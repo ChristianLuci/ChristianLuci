@@ -24,6 +24,6 @@ I’m [**Christian**](https://www.linkedin.com/in/christian-paolo-luci-p%C3%A9re
 
 **Fun Facts:**
 
-* Coffe team for the win ☕
+* Coffee team for the win ☕
 * Konosuba is peak anime
 * **Hobbies:** anime & gym
