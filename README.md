@@ -8,6 +8,13 @@ I’m [**Christian**](https://www.linkedin.com/in/christian-paolo-luci-p%C3%A9re
 - Prompt injection and tool-abuse testing for local LLMs connected through MCP
 - LLM-based code review: flagging security issues, leaked credentials and logic errors in diffs
 - Preparing the Certified AppSec Practitioner (CAP) · TryHackMe Jr Penetration Tester path
+
+---
+
+**Certifications:**
+- [PCEP – Certified Entry-Level Python Programmer](https://www.credly.com/badges/d4ec5954-c2bd-4a4f-bc10-8b5d0a994775) · Python Institute · 2025
+- Microsoft Certified: Azure Fundamentals · 2026
+
 ---
 
 **Some stuff I built:**
